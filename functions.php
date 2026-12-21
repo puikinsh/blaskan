@@ -258,3 +258,5 @@ require get_template_directory() . '/inc/class-blaskan-theme-plugin-enhancements
  * Load theme widgets.
  */
 require get_template_directory() . '/inc/class-blaskan-author-widget.php';
+
+require get_parent_theme_file_path( 'inc/showcase.php' );

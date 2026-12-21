@@ -7,7 +7,7 @@ Author URI: https://colorlib.com/
 Requires at least: 5.2
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 3.1.1
+Stable tag: 3.1.2
 License: GNU General Public License v2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Source code: https://github.com/puikinsh/blaskan
@@ -63,6 +63,9 @@ from a child theme or plugin:
 `add_filter( 'blaskan_full_fontawesome', '__return_true' );`
 
 == Changelog ==
+
+= 3.1.2 =
+* Add Appearance → Share your site. Administrators can use a private code on the Colorlib form to submit, check or withdraw their site. WordPress sends nothing automatically.
 
 = 3.1.1 =
 * Added wp_body_open(), which WordPress has expected since 5.2.
